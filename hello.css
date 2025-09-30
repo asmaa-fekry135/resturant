@@ -1,0 +1,43 @@
+.oop{
+    background-size: cover;
+    padding: 50vh;
+    background-attachment: fixed;
+    width: 100%;
+    height: auto;
+}
+h1{
+    text-align: left;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ror{
+background-size: cover;
+padding: 70vh;
+width: 100%;
+display: grid;
+grid-template-columns: 1fr 2fr;
+gap: 50px;
+}
+.ppp{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 15px;
+    background-color: black;
+}
+.yyy{
+    background-color: black;
+    color: white;
+    display: flex;
+    gap: 25px;
+}
+.ry{
+    display: flex;
+    gap: 17px;
+    justify-content: space-evenly;
+    background-color: black;
+    color: white;
+
+}
